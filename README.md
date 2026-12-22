@@ -7,6 +7,7 @@ A phone-friendly app for learning Italian, for an English speaker with some Span
 - Basics page: focus points, sounds, articles, verbs, phrases, a vegetarian card, numbers, Spanish false friends, Sardinia
 - Cards, quizzes, gap fills, typed answers, sentence building, listening, speaking and spaced review
 - Teacher mode: correct lines, add words, accept other versions, record a voice, answer flagged questions
+- Export and import: one backup file with the teacher's work, recordings and learning progress. Importing merges, and the newer edit wins
 
 `index.html` is the whole app. `manifest.json`, `sw.js` and the icons make it installable when hosted.
 Item ids come from list position, so add new words and sentences only at the end of a list.
