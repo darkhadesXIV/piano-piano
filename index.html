@@ -173,6 +173,8 @@ th{text-align:start;padding:6px 8px;font-size:14px;color:var(--mute);border-bott
 .kcard .cardt{font-size:19px;line-height:1.45;margin:10px 0 16px}.sl{width:120px;height:114px}
 .result{padding-top:0}
 @media(min-width:640px){.hero{padding-top:16px}.hero svg.art{height:auto;max-width:608px;margin:0 auto;border-radius:20px}}
+span.pbar{display:block;margin-top:8px}.wrap.result{padding-left:16px;padding-right:16px}.path{list-style:none;padding:0;margin:18px 0 10px;display:grid;gap:8px}.pstep{display:flex;gap:12px;align-items:center;width:100%;min-height:56px;text-align:start;padding:8px 12px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:inherit;font:inherit;cursor:pointer}.pstep>span:nth-child(2){flex:1;min-width:0;line-height:1.3}.pstep small{display:block;opacity:.8}.pstep.cur{border-color:var(--g2)}.pn{display:grid;place-items:center;width:32px;height:32px;flex:none;border-radius:50%;border:2px solid var(--g2);font-weight:800}.pstep.done .pn{background:var(--g2);color:#fff}.pn svg{width:18px;height:18px}
+.ucard.now{border-color:var(--g2)}.pst{display:block;margin-top:6px;font-weight:700}.nowl{margin:0 0 10px}.gtext>:first-child{margin-top:0}
 </style>
 </head>
 <body>
@@ -278,8 +280,13 @@ const TALK=[
 {id:"t5",it:"L'hai fatto tu?",en:"“Did you make that?”",who:"Cugina",ic:"needle",t:[
 ["Che bel vestito! L'hai fatto tu?","What a lovely dress! Did you make it?","Sì, l'ho fatto io!","Yes, I made it myself!",["Sì, l'hai fatto io!","Hai is “you have”. For yourself: ho."],["Sì, l'ho fatta io!","Il vestito is masculine: fatto."]],
 ["Bravissima! E la gonna?","Amazing! And the skirt?","La gonna l'ho comprata.","The skirt, I bought it.",["La gonna l'ho comprato.","La gonna is feminine: comprata."],["La gonna la compro.","That is “I'm buying it”. It has happened: l'ho comprata."]],
-["Mi insegni a cucire?","Will you teach me to sew?","Volentieri! Hai ago e filo?","Gladly! Do you have a needle and thread?",["Volentieri! Hai aglio e filo?","Aglio is garlic. Needle is ago."],["Volentieri! Ho ago e filo?","Ho is “I have”. Asking her: hai."]],
-["Sì, e ho anche questa stoffa lilla.","Yes, and I also have this lilac fabric.","Che bella! Ti piacciono i bottoni blu?","How lovely! Do you like the blue buttons?",["Che bella! Ti piace i bottoni blu?","Buttons are plural: piacciono."],["Che bello! Ti piacciono i bottoni blu?","La stoffa is feminine: che bella."]]]}
+["Mi insegni a cucire?","Will you teach me to sew?","Con piacere! Hai ago e filo?","With pleasure! Do you have a needle and thread?",["Con piacere! Hai aglio e filo?","Aglio is garlic. Needle is ago."],["Con piacere! Ho ago e filo?","Ho is “I have”. Asking her: hai."]],
+["Sì, e ho anche questa stoffa lilla.","Yes, and I also have this lilac fabric.","Che bella! Ti piacciono i bottoni blu?","How lovely! Do you like the blue buttons?",["Che bella! Ti piace i bottoni blu?","Buttons are plural: piacciono."],["Che bello! Ti piacciono i bottoni blu?","La stoffa is feminine: che bella."]]]},
+{"id":"t6","it":"L'arrivo","en":"Arriving in Sardinia","who":"Cugino","ic":"plane","t":[["Ciao! Dove sei?","Hi! Where are you?","Sono all'aeroporto. Il volo era in ritardo.","I'm at the airport. The flight was late.",["Sono all'aeroporto. Il volo ero in ritardo.","Ero is “I was”. The flight: era."],["Ho all'aeroporto. Il volo era in ritardo.","Being somewhere takes essere: sono."]],["Hai già la valigia?","Do you have your suitcase already?","Sì, ho solo una valigia piccola.","Yes, I only have one small suitcase.",["Sì, ho solo una valigia piccolo.","Valigia is feminine: piccola."],["Sì, hai solo una valigia piccola.","Hai is “you have”. For yourself: ho."]],["Arrivo in macchina. Dove ci vediamo?","I'm coming by car. Where shall we meet?","Ci vediamo alla fermata dell'autobus.","See you at the bus stop.",["Ci vediamo al fermata dell'autobus.","Fermata is feminine: a + la = alla."],["Ci vedo alla fermata dell'autobus.","Vedo is “I see”. For meeting each other: ci vediamo."]],["Va bene. È a destra, poi sempre dritto.","All right. It's to the right, then straight on.","Grazie! A che ora arrivi?","Thank you! What time do you get here?",["Grazie! A che ora arrivo?","Arrivo is “I arrive”. Asking him: arrivi."],["Grazie! Che ora arrivi?","“At what time” needs a: a che ora."]],["Tra dieci minuti. Sei stanca?","In ten minutes. Are you tired?","Un po', ma vorrei vedere il mare!","A bit, but I'd like to see the sea!",["Un po', ma vorrei vedo il mare!","After vorrei use the infinitive: vedere."],["Un po', ma vorrei vedere al mare!","You see something directly: vedere il mare."]]]},
+{"id":"t7","it":"Tra gli animali","en":"Among the animals","who":"Cugina","ic":"paw","t":[["Guarda, le pecore! Ti piacciono gli animali?","Look, the sheep! Do you like animals?","Sì, mi piacciono molto!","Yes, I like them a lot!",["Sì, mi piace molto!","Animali is plural: piacciono."],["Sì, mi piacciono molti!","Here molto means “a lot”, and it never changes."]],["Qual è il tuo animale preferito?","What's your favourite animal?","Il bradipo, perché è lentissimo.","The sloth, because it's very, very slow.",["Il bradipo, perché è lentissima.","Bradipo is masculine: lentissimo."],["Il bradipo, perché sono lentissimo.","Sono is “I am” or “they are”. One sloth: è."]],["Hai mai visto un alpaca?","Have you ever seen an alpaca?","Sì, gli alpaca sono morbidissimi!","Yes, alpacas are very, very soft!",["Sì, i alpaca sono morbidissimi!","Masculine plural before a vowel: gli."],["Sì, gli alpaca è morbidissimi!","Alpacas are many: sono."]],["Qui ci sono gli asini. Vuoi vederli?","There are donkeys here. Do you want to see them?","Sì! Posso accarezzarli?","Yes! Can I stroke them?",["Sì! Posso accarezzarlo?","-lo is for one. Donkeys are many: -li."],["Sì! Posso li accarezzo?","After posso use the infinitive: accarezzarli."]],["Certo, ma piano!","Of course, but gently!","Chi va piano va sano e va lontano!","Slow and steady wins the race!",["Chi vado piano va sano e va lontano!","Chi takes the “he or she” form: va."],["Chi va piano va sana e va lontano!","The proverb speaks in general, so masculine: sano."]]]},
+{"id":"t8","it":"In profumeria","en":"At the beauty shop","who":"Commessa","ic":"drop","t":[["Buongiorno! Posso aiutarla?","Good morning! Can I help you?","Buongiorno! Cerco una crema idratante.","Good morning! I'm looking for a moisturiser.",["Buongiorno! Cerca una crema idratante.","Cerca is “he or she is looking for”. For yourself: cerco."],["Buongiorno! Cerco per una crema idratante.","Cercare already means “to look for”: no per."]],["Per che tipo di pelle?","For what type of skin?","Ho la pelle secca e sensibile.","I have dry, sensitive skin.",["Ho la pelle secco e sensibile.","Pelle is feminine: secca."],["Sono la pelle secca e sensibile.","You have skin: ho."]],["Questa è ottima. Vuole provarla?","This one is excellent. Would you like to try it?","Sì, grazie. È testata sugli animali?","Yes, thank you. Is it tested on animals?",["Sì, grazie. È testato sugli animali?","La crema is feminine: testata."],["Sì, grazie. Ha testata sugli animali?","“Is it tested” takes essere: è."]],["No, mai. Le serve altro?","No, never. Do you need anything else?","Sì, un rossetto lilla, per favore.","Yes, a lilac lipstick, please.",["Sì, una rossetto lilla, per favore.","Rossetto is masculine: un."],["Sì, un rossetto lillo, per favore.","Lilla never changes, like blu and rosa."]],["Ecco. Sono venti euro.","Here you are. That's twenty euros.","Posso pagare con la carta?","Can I pay by card?",["Posso pago con la carta?","After posso use the infinitive: pagare."],["Può pagare con la carta?","Può asks whether she can pay. For yourself: posso."]]]},
+{"id":"t9","it":"I ricordi della nonna","en":"Memories with grandma","who":"Nonna","ic":"scroll","t":[["Da piccola andavi al mare?","Did you go to the seaside as a little girl?","Sì, andavamo al mare ogni estate.","Yes, we used to go to the seaside every summer.",["Sì, siamo andati al mare ogni estate.","A habit in the past takes the imperfect: andavamo."],["Sì, andavano al mare ogni estate.","Andavano is “they used to go”. For “we”: andavamo."]],["E che cosa ti piaceva?","And what did you like?","Mi piaceva giocare con gli animali.","I liked playing with the animals.",["Mi piace giocare con gli animali.","Piace is now. Back then: piaceva."],["Mi piaceva giocavo con gli animali.","After mi piaceva use the infinitive: giocare."]],["Avevi paura di qualcosa?","Were you afraid of anything?","Sì, avevo paura dei cani.","Yes, I was afraid of dogs.",["Sì, ero paura dei cani.","You have fear: avevo."],["Sì, avevo paura dai cani.","Paura takes di: di + i = dei."]],["Chi ti ha insegnato a cucire?","Who taught you to sew?","Mia nonna. Cucivamo insieme.","My grandma. We used to sew together.",["Mia nonna. Cuciamo insieme.","Cuciamo is now. Back then: cucivamo."],["Mio nonna. Cucivamo insieme.","Nonna is feminine: mia."]],["Che bel ricordo!","What a lovely memory!","E tu, nonna, com'eri da piccola?","And you, grandma, what were you like as a little girl?",["E tu, nonna, com'era da piccola?","Era is for “he” or “she”. With tu: eri."],["E tu, nonna, come sei da piccola?","Sei is now. For the past: com'eri."]]]},
+{"id":"t10","it":"Arrivederci, Sardegna!","en":"Saying goodbye","who":"Zia","ic":"home","t":[["Parti domani? Che peccato!","Are you leaving tomorrow? What a shame!","Sì, ma vorrei tornare presto.","Yes, but I'd like to come back soon.",["Sì, ma vorrei torno presto.","After vorrei use the infinitive: tornare."],["Sì, ma vorrebbe tornare presto.","Vorrebbe is “he or she would like”. For yourself: vorrei."]],["Ti è piaciuta la Sardegna?","Did you like Sardinia?","Moltissimo! Era tutto bellissimo.","Very much! Everything was beautiful.",["Moltissimo! Ero tutto bellissimo.","Ero is “I was”. Everything was: era."],["Moltissimo! Era tutti bellissimo.","Tutti is everyone. Everything: tutto."]],["Preparo dei dolci per il viaggio.","I'm making some sweets for the journey.","Grazie, zia! Posso aiutarti?","Thank you, auntie! Can I help you?",["Grazie, zia! Posso ti aiutare?","Ti joins the end of the infinitive: aiutarti."],["Grazie, zia! Posso aiutarmi?","-mi is “myself”. Helping her: aiutarti."]],["No, siediti! Quando tornate?","No, sit down! When are you both coming back?","Torneremo l'anno prossimo!","We'll come back next year!",["Siamo tornati l'anno prossimo!","That is the past. Next year: torneremo."],["Torneremo l'anno prossima!","Anno is masculine: prossimo."]],["Allora un brindisi. Alla famiglia!","Then a toast. To the family!","Alla famiglia! Mi mancherete.","To the family! I'll miss you all.",["Alla famiglia! Vi mancherò.","That is “you will all miss me”."],["Al famiglia! Mi mancherete.","Famiglia is feminine: alla."]]]}
 ];
 const SND=[["c + e, i","Like ch in cheese.","ciao","hi"],["ch","A hard k. The opposite of Spanish ch!","chiave","key"],["g + e, i","Like j in jeans.","giorno","day"],["gh","A hard g, as in go.","traghetto","ferry"],["gn","Like Spanish ñ, or ny in canyon.","bagno","bath"],["gli","Close to lli in million, softer.","famiglia","family"],["sc + e, i","Like sh in ship, Lithuanian š.","pesce","fish"],["sch","Like sk. Not sh.","schiena","back"],["z","ts or dz. Never the Spanish th or s.","zio","uncle"],["s","Often like z between two vowels. Regions differ.","viso","face"],["h","Always silent.","ho","I have"],["r","A tapped r, as in Lithuanian. Rolled when double.","mare","sea"],["double letters","Hold the consonant longer. It changes the meaning: pala is a shovel, palla is a ball.","palla","ball"],["à è ì ò ù","A written accent means: stress this last syllable.","perché","why"]];
 const FOCUS=[["Verb endings","-o means I, -a or -e means he or she. Io mangio, lui mangia.","u2","Non mangio carne."],["Having hunger","Hunger, thirst, fear and age take avere, as in Spanish tener.","u1","Ho fame."],["Piace or piacciono","The same switch as me gusta and me gustan.","u4","Mi piacciono le melanzane."],["Ho or sono in the past","Verbs of movement take essere: sono andata, never ho andato.","u6","Ieri siamo andati in spiaggia."],["Lo before z and s + consonant","Lo zaino, lo zio, lo scoglio.","basics:articles","Lo zaino è nuovo."],["Lo and la for “it”","Il prosciutto: lo posso togliere.","u9","Lo posso togliere."],["The other past","Da piccola avevo: childhood, habits, how things were.","u12","Da piccola avevo paura dei cani."]];
@@ -333,11 +340,47 @@ su misura|a destra|insieme|senza|da piccola
 la crema idratante|il detergente|il siero|il trucco|il rossetto|il fondotinta|l'ombretto|lo smalto|la crema solare
 nuotare|cucire|struccarsi|tornare|aiutare|apparecchiare|sparecchiare
 la medicina|la febbre|il mal di testa|la tosse|la scottatura|il dolore|la salute
-la paura|la scuola|il ricordo|l'invito|l'estate|la ricetta`.split("\n").map(l=>l.split("|"));
+la paura|la scuola|il ricordo|l'invito|l'estate|la ricetta
+dove sei?|di dove sei?|com'è?|qual è?|quante volte?|le fa male?|posso aiutarla?|le serve altro?|ti è piaciuta?|che tipo di
+che bello!|brava!|bravissima!|ecco!|guarda!|che peccato!|siediti!|che bel vestito!|hai ragione|va bene|certo|sì|mi dica|con piacere|salute!|volentieri
+ma|allora|anche|solo|molto|meglio|quale|qui|tantissimo|moltissimo|presto|perché|quando|se|senza|dove|già
+arrivare|vedere|accarezzare|insegnare|provare|pagare|giocare|partire|preparare|nuotare|cucire|tornare|aiutare
+metta|beva|prendi|mi dica|guarda!|siediti!
+era|mi piaceva|cucivamo|andavi|ero|avevo|andavo|giocavo|c'era
+mi mancherete|torneremo|cerco|l'ho comprata|ti ha insegnato|parli|hai ragione|vuoi
+qualcosa|tantissimo|moltissimo|solo|molto
+ottimo|piccolo|buono|lento|morbido
+le spalle|la schiena|la gamba|lo stomaco|gli occhi
+gli animali|la pecora|la capra|l'asino|il cane
+il porceddu|il prosciutto|il maiale|la carne|l'agnello
+la carta|il biglietto|la chiave|venti euro
+il viaggio|la valigia|il volo|il traghetto
+la stoffa lilla|la stoffa|il filo|la gonna|il bottone
+tra dieci minuti|al giorno|ogni giorno|presto|una volta
+perché è lento|va bene|hai ragione|dove sei?|in macchina
+in macchina|a destra|a sinistra|sempre dritto`.split("\n").map(l=>l.split("|"));
 /* Pairs that could both be right for the same question. */
-const NOTWITH=[["ciao","arrivederci"],["ciao","buongiorno"],["vorrei","mi piacerebbe"]];
+const NOTWITH=[["ciao","arrivederci"],["ciao","buongiorno"],["vorrei","mi piacerebbe"],["tantissimo","moltissimo"],["tantissimo","molto"],["moltissimo","molto"],["ecco!","guarda!"],["volentieri","con piacere"],["brava!","bravissima!"],["certo","sì"],["va bene","certo"],["ma","allora"]];
 /* Other natural word orders for the building exercise, now that no capital or full stop shows the order. */
 const ORDERS={"u1s2":["grazie sto bene"],"u1s7":["per favore puoi parlare più piano","puoi per favore parlare più piano"],"u2s2":["in Sardegna vive mio zio"],"u2s3":["parlano inglese i tuoi genitori"],"u2s4":["tutti insieme mangiamo","mangiamo insieme tutti"],"u2s5":["tua nonna come sta"],"u2s6":["con tua sorella vado d'accordo"],"u2s7":["in famiglia quanti siete"],"u3s1":["non mangio né pesce né carne"],"u3s2":["in questo sugo c'è carne"],"u3s3":["nella salsa ci sono acciughe"],"u3s5":["senza prosciutto posso averlo"],"u3s6":["mangio formaggio e uova"],"u3s7":["grazie nemmeno il pollo"],"u3s8":["sono buonissime le verdure"],"u4s0":["il pane carasau mi piace"],"u4s1":["le melanzane mi piacciono"],"u4s2":["cucinare ti piace"],"u4s3":["le olive non mi piacciono"],"u4s5":["per favore ancora un po'"],"u4s6":["grazie basta così sono piena","basta così sono piena grazie"],"u4s8":["ci sono patate pecorino e menta nei culurgiones"],"u5s0":["al mare andiamo"],"u5s1":["la spiaggia più vicina dov'è"],"u5s4":["c'è il maestrale oggi"],"u5s8":["la sabbia non si può portare via","non si può portare la sabbia via"],"u5s9":["sono altissime le dune di Piscinas"],"u5s10":["le onde oggi sono troppo alte","le onde sono troppo alte oggi","oggi sono troppo alte le onde"],"u6s0":["siamo andati in spiaggia ieri","siamo andati ieri in spiaggia"],"u6s2":["stamattina sono arrivata"],"u6s3":["la nonna ha preparato per tutti il pranzo","ha preparato la nonna il pranzo per tutti"],"u6s5":["ieri sera che cosa avete fatto"],"u6s6":["non ho visto mai un bradipo"],"u7s0":["a settembre vado in Sardegna","vado a settembre in Sardegna"],"u7s1":["è in ritardo il volo"],"u7s2":["il traghetto a che ora parte","a che ora il traghetto parte"],"u7s3":["la fermata dell'autobus dov'è"],"u7s5":["il biglietto quanto costa"],"u7s7":["all'aeroporto ci vediamo"],"u7s8":["dalla nonna andiamo"],"u7s9":["visitare la miniera di Montevecchio mi piacerebbe"],"u8s0":["è lentissimo il bradipo"],"u8s1":["sono morbidi gli alpaca"],"u8s2":["il bradipo è il mio animale preferito"],"u8s4":["ci sono i fenicotteri a Cagliari","i fenicotteri ci sono a Cagliari"],"u8s6":["ci sono gli asini bianchi sull'Asinara"],"u8s8":["i cervi sardi vivono sulla Costa Verde","vivono sulla Costa Verde i cervi sardi","sulla Costa Verde i cervi sardi vivono"],"u9s2":["è bello questo vestito lo posso provare"],"u9s3":["è lunga questa gonna la devo accorciare"],"u9s4":["un metro di stoffa mi serve"],"u9s6":["il lilla e il blu mi piacciono","mi piacciono il blu e il lilla"],"u9s7":["sono comode queste scarpe le compro"],"u10s0":["prima di uscire mi trucco"],"u10s2":["ogni sera mi lavo il viso","mi lavo ogni sera il viso"],"u10s3":["metti la crema solare sempre"],"u10s4":["il tuo rossetto di che colore è"],"u10s7":["per la pelle secca questo siero è ottimo","questo siero per la pelle secca è ottimo","è ottimo questo siero per la pelle secca"],"u11s0":["la testa mi fa male"],"u11s1":["le gambe mi fanno male"],"u11s2":["di un medico ho bisogno"],"u11s3":["qui vicino c'è una farmacia","c'è qui vicino una farmacia"],"u11s5":["al sole mi sono scottata"],"u11s6":["molta acqua devi bere"],"u12s0":["avevo paura dei cani da piccola","da piccola dei cani avevo paura"],"u12s1":["ogni estate andavamo al mare","andavamo ogni estate al mare"],"u12s2":["una volta c'era un bradipo","c'era un bradipo una volta"],"u12s3":["mi insegnava a cucire mia nonna","mi insegnava mia nonna a cucire"],"u12s4":["quando eri piccolo com'era la Sardegna"],"u12s5":["il mare era calmo e faceva caldo"],"u12s6":["parlavo solo lituano da bambina"],"u12s7":["mentre cucinavo lo zio è arrivato","è arrivato lo zio mentre cucinavo","lo zio è arrivato mentre cucinavo"],"u13s1":["in cucina posso aiutarti"],"u13s3":["tutto era buonissimo","era buonissimo tutto"],"u13s4":["andremo al mare domani se non piove","se non piove domani andremo al mare","domani se non piove andremo al mare","andremo domani al mare se non piove"],"u13s6":["ti insegno a cucire se vuoi"],"u13s7":["facciamo alla nonna un brindisi"],"u13s8":["l'anno prossimo ci vediamo"]};
+/* The path: each chapter ends in a conversation, and lists the lessons that prepare for it, in order. */
+const CHAP=[["t1","u1","u2"],["t2","u3","u4"],["t3","u5","u6"],["t6","u7"],["t7","u8"],["t5","u9"],["t8","u10"],["t4","u11"],["t9","u12"],["t10","u13"]];
+/* Key words for each conversation that no lesson before it teaches. Its lines are added to the same lesson. */
+const KEYW={
+t1:[["sì","yes"],["dove","where"],["di dove sei?","where are you from?"],["molto","a lot; very","Before a noun it agrees: molta fame."],["parli","you speak","From parlare. I speak: parlo."],["che bello!","how lovely!"],["brava!","well done! (to a woman)"]],
+t2:[["prendi","take; have some","From prendere, talking to a friend."],["il porceddu","roast suckling pig","The famous Sardinian roast. It will be offered to you."],["ma","but"],["allora","so; then"],["anche","also; too"],["hai ragione","you're right","Literally “you have reason”."],["tantissimo","so very much"],["era","it was"]],
+t3:[["quale","which"],["meglio","better"],["va bene","all right; OK"],["in macchina","in the car; by car"],["l'ho comprata","I bought it (feminine)","L' stands for la: la crema, l'ho comprata."],["com'è?","what is it like?"],["ecco!","here we are!; here it is!"]],
+t6:[["dove sei?","where are you?"],["solo","only"],["piccolo","small"],["arrivare","to arrive"],["vedere","to see"],["tra dieci minuti","in ten minutes","Tra plus a time means “from now”."]],
+t7:[["gli animali","animals"],["guarda!","look!"],["qual è?","what is it?; which is it?","No apostrophe: qual è."],["qui","here"],["vuoi","you want","From volere."],["accarezzare","to stroke"],["certo","of course"],["perché è lento","because it's slow"]],
+t5:[["che bel vestito!","what a lovely dress!"],["bravissima!","brilliant! (to a woman)"],["insegnare","to teach","Mi insegni? means “will you teach me?”"],["con piacere","with pleasure"],["la stoffa lilla","lilac fabric","Lilla never changes."]],
+t8:[["posso aiutarla?","can I help you? (formal)","-la is the formal “you”, for a man or a woman."],["cerco","I'm looking for","No per: cerco una crema."],["che tipo di","what type of"],["ottimo","excellent"],["provare","to try"],["le serve altro?","do you need anything else? (formal)"],["venti euro","twenty euros","Euro never changes."],["pagare","to pay"],["la carta","card; paper"]],
+t4:[["mi dica","tell me (formal)","What shopkeepers and pharmacists say for “how can I help?”"],["le fa male?","does it hurt? (formal)"],["le spalle","shoulders"],["metta","put on (formal)"],["beva","drink (formal)"],["quante volte?","how many times?"],["al giorno","per day"]],
+t9:[["andavi","you used to go"],["mi piaceva","I used to like"],["giocare","to play"],["qualcosa","something; anything"],["ti ha insegnato","he or she taught you"],["cucivamo","we used to sew"]],
+t10:[["partire","to leave"],["che peccato!","what a shame!"],["presto","soon; early"],["ti è piaciuta?","did you like it? (feminine)"],["moltissimo","very much"],["preparare","to prepare"],["il viaggio","journey; trip"],["siediti!","sit down! (to a friend)"],["torneremo","we'll come back"],["mi mancherete","I'll miss you all","Literally “you will be lacking to me”."]]};
+/* Reference pages worth reading with a lesson's basics. */
+const MORE={u1:"sounds",u2:"articles",u3:"veggie",u4:"spanish",u5:"sardinia",u6:"verbs",u7:"numbers",u11:"phrases"};
+/* One lesson per conversation: its key words, then each line of it (theirs, then yours). */
+U.push(...CHAP.map(([t])=>{const c=TALK.find(x=>x.id===t);return{id:"k"+t.slice(1),it:c.it,en:"Key lines: "+c.en.replace(/[“”]/g,""),tag:"Conversation",ic:"talk",intro:"The words and lines of this conversation. Learn them here and nothing in it will be new.",gram:null,w:KEYW[t],s:c.t.flatMap(r=>[[r[0],r[1]],[r[2],r[3],"","",[],[r[4],r[5]]]])}}));
 const RANKS=[[0,"Turista","Tourist"],[200,"Ospite","Guest"],[600,"Amica","Friend"],[1500,"Cugina","Cousin"],[3000,"Una di famiglia","One of the family"],[6000,"Sarda onoraria","Honorary Sardinian"]];
 const SLOTH=`<g fill="none" stroke="#8a6f63" stroke-width="13" stroke-linecap="round"><path d="M34 62C24 44 24 30 27 17"/><path d="M86 62c10-18 10-32 7-45"/></g><g stroke="#f3e6d8" stroke-width="3" stroke-linecap="round"><path d="M22 17V9M27 17V7M32 17V9M88 17V9M93 17V7M98 17V9"/></g><ellipse cx="60" cy="74" rx="37" ry="34" fill="#a3867a"/><path d="M30 92a37 34 0 0 0 60 0 44 30 0 0 1-60 0Z" fill="#8a6f63"/><ellipse cx="60" cy="68" rx="27" ry="22" fill="#f3e6d8"/><g fill="#6d554c"><ellipse cx="46" cy="67" rx="10" ry="6" transform="rotate(-24 46 67)"/><ellipse cx="74" cy="67" rx="10" ry="6" transform="rotate(24 74 67)"/></g><g fill="#141c48"><circle cx="48" cy="66" r="3.6"/><circle cx="72" cy="66" r="3.6"/><ellipse cx="60" cy="73" rx="5" ry="3.6"/></g><path d="M51 79q9 8 18 0" fill="none" stroke="#141c48" stroke-width="2.4" stroke-linecap="round"/>`;
 const ART=`<svg class="art" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -373,13 +416,14 @@ const st=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 let tt=0;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2400)}
 
 const IT={};
-for(const u of U){u.w.forEach((x,i)=>{IT[u.id+"w"+i]={id:u.id+"w"+i,u:u.id,k:"w",it:x[0],en:x[1],note:x[2]||""}});u.s.forEach((x,i)=>{IT[u.id+"s"+i]={id:u.id+"s"+i,u:u.id,k:"s",it:x[0],en:x[1],note:x[2]||"",g:x[3]||"",gw:x[4]||[]}})}
+for(const u of U){u.w.forEach((x,i)=>{IT[u.id+"w"+i]={id:u.id+"w"+i,u:u.id,k:"w",it:x[0],en:x[1],note:x[2]||""}});u.s.forEach((x,i)=>{IT[u.id+"s"+i]={id:u.id+"s"+i,u:u.id,k:"s",it:x[0],en:x[1],note:x[2]||"",g:x[3]||"",gw:x[4]||[],tw:x[5]||null}})}
+for(const id in IT)if(id[0]==="k"&&IT[id].k==="s")IT[id].line=+id.split("s")[1]%2?"b":"a";
 const has=id=>!!IT[id]&&!IT[id].del;
 const unitIds=u=>Object.keys(IT).filter(k=>IT[k].u===u&&!IT[k].del);
 const UNIT=id=>U.find(u=>u.id===id);
 
 /* ---------- State ---------- */
-let S=Object.assign({xp:0,streak:0,day:"",srs:{},best:{},talk:{},rate:0.85,voice:"auto",at:0},ld("pp1",{}));
+let S=Object.assign({xp:0,streak:0,day:"",srs:{},best:{},talk:{},seen:{},rate:0.85,voice:"auto",at:0},ld("pp1",{}));
 let FIX=ld("pp1fix",{}),FLAG=ld("pp1flag",{}),EXTRA={};
 /* Items the teacher added: extra/<id> = {id,u,k,it,en,note,at}. Removed ones stay in IT as del, so an open quiz keeps working. */
 function setExtra(o){EXTRA={};for(const k in IT)if(IT[k].x)IT[k].del=true;
@@ -583,7 +627,7 @@ async function exportAll(){if(busy)return;busy=true;
   await chunks(Object.keys(FIX).filter(id=>FIX[id].rec),async id=>{const d=await loadRec(id);if(d)audio[id]=d;else lost++});
   if(!Object.keys(FIX).length&&!Object.keys(EXTRA).length&&!Object.keys(FLAG).length&&!hasProgress(S)){toast("Nothing to export yet.");return}
   const now=new Date(),z=n=>String(n).padStart(2,"0"),name="piano-piano-"+now.getFullYear()+"-"+z(now.getMonth()+1)+"-"+z(now.getDate())+"-"+z(now.getHours())+z(now.getMinutes())+".json";
-  const blob=new Blob([JSON.stringify({app:"piano-piano",v:1,at:now.getTime(),extra:EXTRA,fixes:FIX,flags:FLAG,audio,progress:{xp:S.xp,streak:S.streak,day:S.day,srs:S.srs,best:S.best,talk:S.talk}})],{type:"application/json"});
+  const blob=new Blob([JSON.stringify({app:"piano-piano",v:1,at:now.getTime(),extra:EXTRA,fixes:FIX,flags:FLAG,audio,progress:{xp:S.xp,streak:S.streak,day:S.day,srs:S.srs,best:S.best,talk:S.talk,seen:S.seen}})],{type:"application/json"});
   if(SAVER)await SAVER.save({filename:name,data:blob});
   else{const a=document.createElement("a"),u=URL.createObjectURL(blob);a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000)}
   st("pp1exp",now.getTime());if(!typing())render();
@@ -604,9 +648,10 @@ function readBackup(t){let j;try{j=JSON.parse(t)}catch(e){throw "bad"}
   if(Array.isArray(v.alts)){const a=v.alts.filter(x=>typeof x==="string"&&x).map(x=>x.slice(0,300)).slice(0,8);if(a.length)f.alts=a}
   if(num(v.rec)>0&&d.audio[id])f.rec=num(v.rec);d.fixes[id]=f}
  for(const [id,v] of Object.entries(obj(j.flags)))if(known(id))d.flags[id]={id,at:num(v&&v.at)};
- const p=obj(j.progress),q={xp:Math.max(0,Math.round(num(p.xp))),streak:Math.max(0,Math.round(num(p.streak))),day:/^\d{4}-\d{1,2}-\d{1,2}$/.test(p.day)?p.day:"",srs:{},best:{},talk:{}};
+ const p=obj(j.progress),q={xp:Math.max(0,Math.round(num(p.xp))),streak:Math.max(0,Math.round(num(p.streak))),day:/^\d{4}-\d{1,2}-\d{1,2}$/.test(p.day)?p.day:"",srs:{},best:{},talk:{},seen:{}};
  for(const [id,r] of Object.entries(obj(p.srs)))if(known(id)&&r)q.srs[id]={b:Math.min(7,Math.max(0,Math.round(num(r.b)))),due:num(r.due)};
  for(const [id,b] of Object.entries(obj(p.best)))if(UNIT(id))q.best[id]=Math.min(100,Math.max(0,Math.round(num(b))));
+ for(const k of Object.keys(obj(p.seen)))if(/^[gw]:/.test(k)&&UNIT(k.slice(2)))q.seen[k]=1;
  for(const t of TALK){const b=num(obj(p.talk)[t.id],-1);if(b>=0)q.talk[t.id]=Math.min(t.t.length,Math.round(b))}
  if(hasProgress(q))d.progress=q;return d}
 function imClose(){IM.d=null;const m=$("#modal");m.hidden=true;m.innerHTML="";document.body.classList.remove("modal-on");render()}
@@ -652,28 +697,51 @@ const sayT=t=>`<button class="ib" data-act="say" data-t="${esc(t)}" aria-label="
 const badges=x=>(x.ok?'<span class="badge">checked</span>':"")+(x.fx?'<span class="badge fx">corrected</span>':"")+(x.rec?'<span class="badge rc">recorded</span>':"")+(x.x?'<span class="badge ad">added</span>':"");
 const altLine=(x,l)=>x.alts.length?`<div class="alt">${l} ${x.alts.map(esc).join(" · ")}</div>`:"";
 const prHint=x=>x.pr?`<div class="pr">Say: ${esc(x.pr)}</div>`:"";
-const nextUnit=()=>U.find(u=>(S.best[u.id]||0)<80)||U[0];
-function plan(){const w=Math.ceil((new Date(2027,8,1)-new Date())/(7*DAY)),left=U.filter(u=>(S.best[u.id]||0)<80).length;
- if(w<1)return left?`${left} lessons left. Piano piano.`:"Every lesson passed. Buon viaggio!";
- if(!left)return `${w} weeks to September 2027, and every lesson passed. Keep reviewing.`;
- const p=w/left;return `${w} weeks to September 2027 · ${left} lessons to go · ${p>=1.5?"about one every "+Math.floor(p)+(Math.floor(p)===1?" week":" weeks"):p>=1?"one a week":"more than one a week"}`}
+/* ---------- The path: chapters of basics, words, practice, key lines and a conversation ---------- */
+const TK=id=>TALK.find(t=>t.id===id),CH=id=>CHAP.find(c=>c[0]===id),KU=t=>"k"+t.slice(1),chapOf=u=>CHAP.find(c=>c.includes(u)||KU(c[0])===u);
+const passed=u=>(S.best[u]||0)>=80||(u[0]==="k"&&S.talk["t"+u.slice(1)]!=null);
+const saw=k=>!!(S.seen||{})[k];
+function steps(c){const o=[];for(const u of c.slice(1))o.push({k:"g",u,h:"Basics",d:UNIT(u).gram[0]},{k:"w",u,h:"Words",d:UNIT(u).en},{k:"q",u,h:"Practice",d:UNIT(u).en});
+ const k=KU(c[0]);o.push({k:"w",u:k,h:"Key lines",d:"Words and replies for the conversation"},{k:"q",u:k,h:"Practice the lines",d:"Get your replies ready"},{k:"t",u:k,t:c[0],h:"Conversation",d:TK(c[0]).en});return o}
+const isDone=s=>s.k==="t"?S.talk[s.t]!=null:passed(s.u)||(s.k!=="q"&&saw(s.k+":"+s.u));
+const chDone=c=>S.talk[c[0]]!=null&&steps(c).every(isDone),chReady=c=>steps(c).slice(0,-1).every(isDone);
+/* The next step: the first one not done, chapter by chapter. After a step, stay in its chapter while anything is left there. */
+function curStep(from){const l=from&&!chDone(from)?[from]:CHAP;for(const c of l){const i=steps(c).findIndex(s=>!isDone(s));if(i>=0)return{c,i,n:steps(c).length,s:steps(c)[i]}}return null}
+const nextUnit=()=>{const p=curStep();return UNIT(p?p.s.u:"u1")};
+const stepBtn=(s,label,cls)=>`<button class="btn ${cls||"y"}" data-act="step" data-k="${s.k}" data-u="${s.u}">${label}</button>`;
+const goOn=(u,cls)=>{const c=chapOf(u),p=curStep(c);if(!p)return "";const same=p.c===c;return `${same?"":`<p>Next chapter: <b>${esc(TK(p.c[0]).en)}</b></p>`}${stepBtn(p.s,`Next: ${esc(p.s.h)}`+(p.s.k==="g"||p.s.k==="t"||(p.s.u!==u&&p.s.u[0]!=="k")?` · ${esc(p.s.d)}`:""),(cls||"y")+" wide")}`};
+function seen(k){S.seen=Object.assign({},S.seen,{[k]:1});save()}
+const SI={g:"book",w:"leaf",q:"check",t:"talk"};
+function stepList(c){const p=curStep(c),cur=p&&p.c===c?p.i:-1;return `<ol class="path">${steps(c).map((s,i)=>{const d=isDone(s);return `<li><button class="pstep${d?" done":i===cur?" cur":""}" data-act="step" data-k="${s.k}" data-u="${s.u}"><span class="pn">${d?ic("check"):i+1}</span><span><b>${esc(s.h)}</b><small>${esc(s.d)}${s.k==="q"&&S.best[s.u]!=null?` · best ${S.best[s.u]}%`:""}${s.k==="t"&&S.talk[s.t]!=null?` · best ${S.talk[s.t]} of ${TK(s.t).t.length}`:""}</small></span>${i===cur?'<span class="badge">Next</span>':""}</button></li>`}).join("")}</ol>`}
+function vChap(c){const t=TK(c[0]),n=CHAP.indexOf(c)+1,p=curStep(c),here=p&&p.c===c;
+ return `<div class="wrap"><button class="back" data-go="home">${ic("left")} Your path</button>
+<div class="uhead"><span class="ico">${ic(t.ic)}</span><div><h1>${esc(t.en)}</h1><p>Chapter ${n} · ${esc(t.it)}</p></div></div>
+<p>${chDone(c)?"Chapter finished. Come back to any step whenever you like.":chReady(c)?"You have done every step before it. You are ready for the conversation.":"Follow the steps in order. By the end you will know every line of the conversation."}</p>
+${here?stepBtn(p.s,`${p.i?"Continue":"Start"}: ${esc(p.s.h)}`,"y wide"):""}
+${stepList(c)}
+<p class="muted">Practice is ticked off at 80%. Nothing is locked, so you can open any step early.</p>
+<h2>Lessons in this chapter</h2><div class="units">${[...c.slice(1),KU(c[0])].map(id=>{const u=UNIT(id);return `<button class="ucard" data-go="${id}"><span class="ico">${ic(u.ic,"i")}</span><span><h3>${esc(u.en)}</h3><p>${esc(u.it)} · every word and sentence</p><span class="pbar"><i style="width:${Math.round(mastery(id)*100)}%"></i></span></span></button>`}).join("")}</div></div>`}
+function vGram(){const u=UNIT(M.u),m=MORE[u.id];return `<div class="wrap"><div class="qbar"><button class="ib" data-act="exit" aria-label="Close">${ic("x")}</button><span style="flex:1">Basics · ${esc(u.en)}</span></div><h1>${esc(u.gram[0])}</h1><p>${esc(u.intro)}</p><div class="panel gtext">${u.gram[1]}</div>${m?`<details class="gram"${m==="sounds"?" open":""}><summary>Also useful: ${esc(BAS[m][0])}</summary>${BAS[m][1]()}</details>`:""}<button class="btn y wide" data-act="gdone">Got it. Next: ${passed(u.id)||saw("w:"+u.id)?"Continue":"Words"}</button><p class="muted" style="margin-top:10px">You can find this again any time in the lesson.</p></div>`}
+function plan(){const w=Math.ceil((new Date(2027,8,1)-new Date())/(7*DAY)),left=CHAP.filter(c=>!chDone(c)).length,ch=left+(left===1?" chapter":" chapters");
+ if(w<1)return left?`${ch} left. Piano piano.`:"Every chapter finished. Buon viaggio!";
+ if(!left)return `${w} weeks to September 2027, and every chapter finished. Keep reviewing.`;
+ const p=w/left;return `${w} weeks to September 2027 · ${ch} to go · ${p>=1.5?"about one every "+Math.floor(p)+(Math.floor(p)===1?" week":" weeks"):p>=1?"one a week":"more than one a week"}`}
 function vHome(){
- const r=rank(),next=nextUnit(),due=dueIds().length;
+ const r=rank(),p=curStep(),due=dueIds().length;
  return `<section class="hero">${ART}
 <div class="wrap"><h1>Piano piano</h1><p class="sub">“Slowly, slowly”: Italian for the family table, the beach and everything in between.</p>
-<div class="row"><button class="btn y" data-act="daily">Today's 10 questions</button><button class="btn ghost" data-go="${next.id}">${esc(next.en)}</button></div>
+${p?`<p class="sub nowl">Chapter ${CHAP.indexOf(p.c)+1}: <b>${esc(TK(p.c[0]).en)}</b> · step ${p.i+1} of ${p.n}</p>`:""}<div class="row">${p?stepBtn(p.s,`${S.xp||p.i?"Continue":"Start"}: ${esc(p.s.h)}`):""}<button class="btn ${p?"ghost":"y"}" data-act="daily">Today's 10 questions</button></div>
 <div class="stats"><div><b>${S.xp}</b><span>XP</span></div><div><b>${S.streak}</b><span>day streak</span></div><div><b>${due}</b><span>to review</span></div></div>
 <p class="sub planl">${esc(plan())}</p></div></section>
-<div class="wrap"><h2>Lessons</h2><div class="units">${U.map(u=>{const m=Math.round(mastery(u.id)*100);return `<button class="ucard" data-go="${u.id}"><span class="ico">${ic(u.ic,"i")}</span><span><h3>${esc(u.en)}</h3><p>${esc(u.it)} · ${esc(u.tag)}${S.best[u.id]!=null?` · best ${S.best[u.id]}%`:""}</p><span class="pbar"><i style="width:${m}%"></i></span></span></button>`}).join("")}</div>
-<h2>Conversations</h2><p class="muted">Someone in Sardinia speaks; you choose the reply. No points lost for getting it wrong.</p><div class="units">${TALK.map(t=>`<button class="ucard" data-act="talk" data-id="${t.id}"><span class="ico">${ic(t.ic,"i")}</span><span><h3>${esc(t.en)}</h3><p style="margin-bottom:0">${esc(t.it)}${S.talk[t.id]!=null?` · best ${S.talk[t.id]} of ${t.t.length}`:""}</p></span></button>`).join("")}</div>
+<div class="wrap"><h2>Your path</h2><p class="muted">Each chapter leads to one conversation: first the basics, then the words, then practice, then you talk.</p><div class="units">${CHAP.map((c,i)=>{const t=TK(c[0]),st=steps(c),d=st.filter(isDone).length,cur=p&&p.c===c;return `<button class="ucard${cur?" now":""}" data-go="${c[0]}"><span class="ico">${ic(chDone(c)?"check":t.ic,"i")}</span><span><h3>${i+1}. ${esc(t.en)}</h3><p>Lessons: ${c.slice(1).map(u=>esc(UNIT(u).en)).join(", ")}</p><span class="pbar"><i style="width:${d/st.length*100}%"></i></span><small class="pst">${chDone(c)?"Finished":chReady(c)?"Ready for the conversation":cur?`You are here · ${d} of ${st.length} steps`:`${d} of ${st.length} steps`}</small></span></button>`}).join("")}</div>
 <p class="muted" style="margin-top:18px">Your level: ${esc(r[1])} (${esc(r[2])}). Claude wrote these lessons. Your teacher can correct any lesson line and record a real voice for it in Teacher mode.</p></div>`}
 function itemRow(id){const x=get(id);return `<div class="item">${sayBtn(id)}<div><div class="it">${esc(x.it)}${badges(x)}</div>${prHint(x)}<div class="en">${esc(x.en)}</div>${x.note?`<div class="note">${esc(x.note)}</div>`:""}${altLine(x,"Also correct:")}</div>${flagBtn(id)}</div>`}
 function vUnit(u){const ids=unitIds(u.id);
- return `<div class="wrap"><button class="back" data-go="home">${ic("left")} Lessons</button>
+ return `<div class="wrap"><button class="back" data-go="${chapOf(u.id)[0]}">${ic("left")} Chapter ${CHAP.indexOf(chapOf(u.id))+1}</button>
 <div class="uhead"><span class="ico">${ic(u.ic)}</span><div><h1>${esc(u.it)}</h1><p>${esc(u.en)} · ${esc(u.tag)}</p></div></div>
-<p>${esc(u.intro)}</p>
+<p>${esc(u.intro)}</p><p class="muted">Prepares you for the conversation: <b>${esc(TK(chapOf(u.id)[0]).en)}</b></p>
 <div class="acts"><button class="btn y" data-act="cards" data-u="${u.id}">Learn the words</button><button class="btn g" data-act="quiz" data-u="${u.id}">Practice</button><button class="btn" data-act="speakall" data-u="${u.id}">${ic("mic")} Speaking drill</button></div>
-<details class="gram"><summary>Grammar: ${u.gram[0]}</summary>${u.gram[1]}</details>
+${u.gram?`<details class="gram"><summary>Grammar: ${u.gram[0]}</summary>${u.gram[1]}</details>`:""}
 <h2>Words</h2><div class="list">${ids.filter(i=>IT[i].k==="w").map(itemRow).join("")}</div>
 <h2>Sentences</h2><div class="list">${ids.filter(i=>IT[i].k==="s").map(itemRow).join("")}</div>
 <p class="muted" style="margin-top:14px">Tap the flag on anything you want to ask your teacher about.</p></div>`}
@@ -685,7 +753,7 @@ function vCards(){const id=M.list[M.i],x=get(id),n=M.list.length;
 <div class="nav2"><button class="btn" data-act="prev" ${M.i?"":"disabled"}>Back</button><button class="btn y" data-act="next">${M.i===n-1?"Start practice":"Next"}</button></div></div>`}
 function opts(q){return `<div class="opts">${q.opts.map((o,k)=>{let c="";if(M.ans){if(o.id===q.id)c=" ok";else if(k===M.ans.k)c=" no"}return `<button class="opt${c}" data-act="pick" data-k="${k}" ${M.ans?"disabled":""}>${esc(o.txt)}</button>`}).join("")}</div>`}
 /* After a wrong choice, say what the chosen option means. */
-function chose(q,x){if(M.ans.ok||!q.opts||!(M.ans.k>=0)||q.t==="gap")return"";const o=q.opts[M.ans.k];if(!o||!IT[o.id]||o.id===q.id)return"";const d=get(o.id);return `<p>You chose: <b>${esc(d.it)}</b> = ${esc(d.en)}</p>`}
+function chose(q,x){if(M.ans.ok||!q.opts||!(M.ans.k>=0)||q.t==="gap")return"";const o=q.opts[M.ans.k];if(o&&o.why)return `<p>${esc(o.why)}</p>`;if(!o||!IT[o.id]||o.id===q.id)return"";const d=get(o.id);return `<p>You chose: <b>${esc(d.it)}</b> = ${esc(d.en)}</p>`}
 function vQuiz(){const q=M.qs[M.i],x=get(q.id),n=M.qs.length;let b="";
  const head=`<div class="qbar"><button class="ib" data-act="exit" aria-label="Quit">${ic("x")}</button><div class="pbar"><i style="width:${M.i/n*100}%"></i></div><span>${M.i+1}/${n}</span></div>`;
  if(q.t==="it2en")b=`<p class="kicker">What does this mean?</p><div class="prow"><div class="prompt">${esc(x.it)}</div>${sayBtn(x.id)}</div>${opts(q)}`;
@@ -697,16 +765,17 @@ function vQuiz(){const q=M.qs[M.i],x=get(q.id),n=M.qs.length;let b="";
  else b=`<p class="kicker">Say it aloud</p><div class="prompt">${esc(x.it)}</div><p class="en2">${esc(x.en)}</p><div class="row"><button class="btn g" data-act="say" data-id="${x.id}">${ic("say")} Listen</button><button class="btn" data-act="hear" data-id="${x.id}">${ic("mic")} Speak</button></div><div class="heard" id="heard">${HEARD}</div>${M.ans?"":`<p class="kicker">How did it go?</p><div class="row"><button class="btn y" data-act="self" data-ok="1">I said it well</button><button class="btn" data-act="self" data-ok="0">Not yet</button></div>`}`;
  const fb=M.ans?`<div class="spacer"></div><div class="fb${M.ans.ok?"":" no"}" role="status"><div class="wrap"><h3>${M.ans.ok?esc(typeof M.ans.alt==="string"?"Giusto! "+M.ans.alt:M.ans.alt?"Giusto! Your version is correct too.":"Giusto! Correct."):"Not quite."}</h3><div class="prow"><p><b>${esc(x.it)}</b> = ${esc(x.en)}</p>${sayBtn(x.id)}</div>${chose(q,x)}${x.alts.length?`<p>${altLine(x,"Also correct:")}</p>`:""}${x.note?`<p class="note">${esc(x.note)}</p>`:""}<div class="row"><button class="btn y" data-act="nextq">Continue</button><button class="btn${FLAG[x.id]?" on":""}" data-act="flag" data-id="${x.id}">${ic("flag")} ${FLAG[x.id]?"Flagged":"Ask teacher"}</button></div></div></div>`:"";
  return `<div class="wrap">${head}${b}</div>${fb}`}
-function vDone(){const r=rank();return `<div class="wrap result"><svg class="sl" viewBox="0 0 120 114" aria-hidden="true"><path d="M0 11H120" stroke="var(--g2)" stroke-width="5"/>${SLOTH}</svg><div class="pct">${M.pct}%</div><h2>${M.pct>=80?"Bravissima!":M.pct>=50?"Brava. Solid progress.":"Piano piano. Once more?"}</h2><p>${M.score} of ${M.n} correct · +${M.xp} XP · ${esc(r[1])} (${esc(r[2])})</p><div class="row" style="justify-content:center">${M.u?`<button class="btn y" data-act="quiz" data-u="${M.u}">Practice again</button>`:`<button class="btn y" data-act="daily">Ten more</button>`}<button class="btn" data-act="exit">Done</button></div></div>`}
+function vDone(){const r=rank();return `<div class="wrap result"><svg class="sl" viewBox="0 0 120 114" aria-hidden="true"><path d="M0 11H120" stroke="var(--g2)" stroke-width="5"/>${SLOTH}</svg><div class="pct">${M.pct}%</div><h2>${M.pct>=80?"Bravissima!":M.pct>=50?"Brava. Solid progress.":"Piano piano. Once more?"}</h2><p>${M.score} of ${M.n} correct · +${M.xp} XP · ${esc(r[1])} (${esc(r[2])})</p><div class="row" style="justify-content:center">${M.u?`${passed(M.u)?goOn(M.u):""}<button class="btn${passed(M.u)?"":" y"}" data-act="quiz" data-u="${M.u}">Practice again</button>`:`<button class="btn y" data-act="daily">Ten more</button>`}<button class="btn" data-act="exit">${M.u?"Back to the steps":"Done"}</button></div>${M.u&&!passed(M.u)?`<p class="muted">80% ticks this step off. Look over the words, then try again.</p>`:""}</div>`}
+const TL=(c,i,r)=>get(KU(c.id)+"s"+(2*i+(r?1:0)));
 function vTalk(){const c=TALK.find(t=>t.id===M.id),n=c.t.length,done=M.i>=n;
- const line=(t)=>`<div class="bub">${sayT(t[0])}<div><small>${esc(c.who)}</small><div class="it">${esc(t[0])}</div>${M.tr||M.i>c.t.indexOf(t)||M.ans?`<div class="en">${esc(t[1])}</div>`:""}</div></div>`;
- const mine=t=>`<div class="bub me">${sayT(t[2])}<div><small>You</small><div class="it">${esc(t[2])}</div><div class="en">${esc(t[3])}</div></div></div>`;
+ const line=(i,tr)=>{const x=TL(c,i,0);return `<div class="bub">${sayBtn(x.id)}<div><small>${esc(c.who)}</small><div class="it">${esc(x.it)}</div>${tr?`<div class="en">${esc(x.en)}</div>`:""}</div></div>`};
+ const mine=i=>{const x=TL(c,i,1);return `<div class="bub me">${sayBtn(x.id)}<div><small>You</small><div class="it">${esc(x.it)}</div><div class="en">${esc(x.en)}</div>${altLine(x,"Also good:")}</div></div>`};
  let h=`<div class="wrap"><div class="qbar"><button class="ib" data-act="exit" aria-label="Close">${ic("x")}</button><div class="pbar"><i style="width:${M.i/n*100}%"></i></div><span>${Math.min(M.i+1,n)}/${n}</span></div><p class="kicker">${esc(c.en)}</p><div class="chat">`;
- c.t.slice(0,M.i).forEach(t=>{h+=line(t)+mine(t)});
- if(done)return h+`</div><div class="panel"><h3>${M.score===n?"Perfetto!":"Finito!"}</h3><p>${M.score} of ${n} right first time · +${M.xp} XP</p><div class="row"><button class="btn y" data-act="talk" data-id="${c.id}">Again</button><button class="btn" data-act="exit">Done</button></div></div></div>`;
- const t=c.t[M.i];h+=line(t)+(M.ans?mine(t):"")+"</div>";
+ for(let i=0;i<Math.min(M.i,n);i++)h+=line(i,true)+mine(i);
+ if(done)return h+`</div><div class="panel"><h3>${M.score===n?"Perfetto!":"Finito!"}</h3><p>${M.score} of ${n} right first time · +${M.xp} XP</p><div class="row">${goOn(KU(c.id))}<button class="btn" data-act="talk" data-id="${c.id}">Again</button><button class="btn" data-act="exit">Back to the steps</button></div></div></div>`;
+ const t=c.t[M.i];h+=line(M.i,M.tr||M.ans)+(M.ans?mine(M.i):"")+"</div>";
  if(M.ans)return h+`<button class="btn y wide" data-act="tnext" id="tn">Continue</button></div>`;
- return h+`${M.tr?"":`<button class="back" data-act="ttr">Show the English</button>`}<p class="kicker" style="margin-top:10px">Your reply</p><div class="opts" style="margin-top:6px">${M.o.map((o,k)=>`<button class="opt${M.bad.includes(o)?" no":""}" data-act="tpick" data-k="${k}" ${M.bad.includes(o)?"disabled":""}>${esc(o?t[3+o][0]:t[2])}${M.bad.includes(o)?`<span class="why">${esc(t[3+o][1])}</span>`:""}</button>`).join("")}</div></div>`}
+ return h+`${M.tr?"":`<button class="back" data-act="ttr">Show the English</button>`}<p class="kicker" style="margin-top:10px">Your reply</p><div class="opts" style="margin-top:6px">${M.o.map((o,k)=>`<button class="opt${M.bad.includes(o)?" no":""}" data-act="tpick" data-k="${k}" ${M.bad.includes(o)?"disabled":""}>${esc(o?t[3+o][0]:TL(c,M.i,1).it)}${M.bad.includes(o)?`<span class="why">${esc(t[3+o][1])}</span>`:""}</button>`).join("")}</div></div>`}
 function vReview(){const d=dueIds(),learned=Object.keys(S.srs).filter(has).length;
  const nx=Object.values(S.srs).filter(r=>r.due>Date.now()).sort((a,b)=>a.due-b.due)[0];
  const weak=Object.entries(S.srs).filter(([k,r])=>has(k)&&r.b<=1).map(x=>x[0]).slice(0,12);
@@ -774,8 +843,8 @@ ${k.show?`<div class="row"><button class="btn y" data-act="kgrade" data-ok="1">$
 
 let formKey="";
 function render(){let h;
- if(M&&M.type==="cards")h=vCards();else if(M&&M.type==="quiz")h=vQuiz();else if(M&&M.type==="done")h=vDone();else if(M&&M.type==="talk")h=vTalk();
- else if(view==="review")h=vReview();else if(view==="basics")h=vBasics();else if(view==="teacher")h=vTeacher();else if(UNIT(view))h=vUnit(UNIT(view));else h=vHome();
+ if(M&&M.type==="cards")h=vCards();else if(M&&M.type==="quiz")h=vQuiz();else if(M&&M.type==="done")h=vDone();else if(M&&M.type==="talk")h=vTalk();else if(M&&M.type==="gram")h=vGram();
+ else if(view==="review")h=vReview();else if(view==="basics")h=vBasics();else if(view==="teacher")h=vTeacher();else if(UNIT(view))h=vUnit(UNIT(view));else if(CH(view))h=vChap(CH(view));else h=vHome();
  const fk=view==="teacher"&&!M?T.edit||(T.add?"add":""):"",kept=fk&&fk===formKey?[...document.querySelectorAll("#app .tform [id]")].filter(e=>"value" in e).map(e=>[e.id,e.value]):[];formKey=fk;
  $("#app").innerHTML=h;
  for(const [i,v] of kept){const e=document.getElementById(i);if(e)e.value=v}
@@ -784,10 +853,10 @@ function render(){let h;
   const ty=$("#ty");if(ty&&!ty.disabled&&!(M.qs[M.i].val))ty.focus({preventScroll:true});
  prefetch(M&&M.type==="cards"?M.list:M&&M.type==="quiz"?M.qs.map(q=>q.id):view==="teacher"?unitIds(T.u).concat(Object.keys(FLAG)):UNIT(view)?unitIds(view):[]);
  $("#xp").innerHTML=ic("star")+S.xp+" XP";$("#st").innerHTML=ic("flame")+S.streak;
- const nv=UNIT(view)?"home":view;
+ const nv=UNIT(view)||CH(view)?"home":view;
  $("#nav").innerHTML=[["home","home","Learn"],["basics","book","Basics"],["review","rev","Review"],["teacher","team","Teacher"]].map(n=>`<a href="#${n[0]}" class="${nv===n[0]?"on":""}">${ic(n[1])}<span>${n[2]}</span></a>`).join("");
  document.body.classList.toggle("focus",!!M)}
-function route(){const h=(location.hash||"").slice(1);M=null;T.edit=T.add=T.del=null;HEARD="";view=UNIT(h)||["review","basics","teacher","home"].includes(h)?h:"home";render();window.scrollTo(0,0)}
+function route(){const h=(location.hash||"").slice(1);M=null;T.edit=T.add=T.del=null;HEARD="";view=UNIT(h)||CH(h)||["review","basics","teacher","home"].includes(h)?h:"home";render();window.scrollTo(0,0)}
 function go(h){if(location.hash.slice(1)===h)route();else location.hash=h}
 
 /* ---------- Quiz engine ---------- */
@@ -803,6 +872,7 @@ function rivals(x,t){const f=t==="it2en"?"en":"it",w=x.k==="w",L=x[f].length;
   .filter(d=>norm(d.it)!==norm(x.it)&&!sameMeaning(x,d)&&!NOPAIR.has(IT[x.id].it+"|"+IT[d.id].it))
   .map(d=>[d,(w&&kin(x,d)?4:0)+(w&&shape(x.it)===shape(d.it)?1.5:0)+(IT[d.id].u===IT[x.id].u?1:0)+(!w&&endOf(d[f])===endOf(x[f])?2:0)+sim(noArt(x.it),noArt(d.it))*(t==="listen"?8:3)-Math.abs(d[f].length-L)*(w?.05:.03)+Math.random()*1.8]).sort((a,b)=>b[1]-a[1]).map(r=>r[0])}
 function mkOpts(q,x){const f=q.t==="it2en"?"en":"it",fx=FIX[q.id]||{},near=x.k==="s"&&f==="en"&&!IT[q.id].x&&!fx.it&&!fx.en&&(NEAR[IT[q.id].u]||[])[+q.id.split("s")[1]];
+ if(f==="it"&&IT[q.id].tw&&q.t==="en2it"){const ok=[x.it,...x.alts].map(norm),w=IT[q.id].tw.filter(r=>!ok.includes(norm(r[0])));if(w.length)return shuf([{id:q.id,txt:x.it},...w.map((r,i)=>({id:"_"+i,txt:r[0],why:r[1]}))])}
  if(near)return shuf([{id:q.id,txt:x.en},...near.map((t,i)=>({id:"_"+i,txt:t}))]);
  const seen=new Set([norm(x[f])]),ds=[];for(const d of rivals(x,q.t)){const n=norm(d[f]);if(seen.has(n)||ds.some(y=>sameMeaning(y,d)))continue;seen.add(n);ds.push(d);if(ds.length===(x.k==="w"?3:2))break}
  let o=[x,...ds].map(d=>({id:d.id,txt:d[f]}));
@@ -834,9 +904,10 @@ function prepQ(){const q=M.qs[M.i],x=get(q.id);M.ans=null;HEARD="";
 function startQuiz(ids,u){if(!ids.length){toast("Nothing to practise yet.");return}
  const qs=ids.map(id=>{const k=IT[id].k;const known=(S.srs[id]||{}).b>=2;
   /* Weighted towards producing Italian: known words are typed, known sentences are built or completed. */
-  const ts=k==="w"?known?["type","type","type","en2it","listen"]:["it2en","en2it","en2it","listen"]:(known?["build","build","speak"]:["build","it2en","speak"]).concat(gapParts(get(id))?["gap","gap","gap","gap"]:[]);return{id,t:ts[Math.random()*ts.length|0]}});
+  const ts=k==="w"?known?["type","type","type","en2it","listen"]:["it2en","en2it","en2it","listen"]:(known?["build","build","speak"]:["build","it2en","speak"]).concat(gapParts(get(id))?["gap","gap","gap","gap"]:[]);const line=IT[id].line;if(line)ts.splice(0,9,...(line==="b"?known?["build","en2it","speak"]:["en2it","en2it","build","speak"]:["it2en","listen"]));return{id,t:ts[Math.random()*ts.length|0]}});
  M={type:"quiz",qs,i:0,score:0,xp:0,u};prepQ();render();window.scrollTo(0,0)}
-function quizFor(u){const ids=unitIds(u);return shuf([...shuf(ids.filter(i=>IT[i].k==="w")).slice(0,8),...shuf(ids.filter(i=>IT[i].k==="s")).slice(0,4)])}
+function quizFor(u){const ids=unitIds(u);
+ if(u[0]==="k")return shuf([...shuf(ids.filter(i=>IT[i].k==="w")).slice(0,5),...ids.filter(i=>IT[i].line==="b"),...shuf(ids.filter(i=>IT[i].line==="a")).slice(0,2)]);return shuf([...shuf(ids.filter(i=>IT[i].k==="w")).slice(0,8),...shuf(ids.filter(i=>IT[i].k==="s")).slice(0,4)])}
 /* Typed answers: spaces, capitals and punctuation are ignored; a missing accent or article is accepted with a reminder. */
 const squash=s=>norm(s).replace(/ /g,""),noArt=s=>norm(s).replace(/^(il|lo|la|l|i|gli|le) /,"");
 function checkType(v,x){const f=[x.it,...x.alts];
@@ -850,10 +921,12 @@ function daily(){const due=dueIds(),ids=due.slice(0,due.length>=10?10:7),nu=next
  const sw=fresh.filter(i=>IT[i].k==="w"),ss=fresh.filter(i=>IT[i].k==="s");
  const add=[...ss.slice(0,3),...sw,...ss.slice(3),...shuf(Object.keys(IT).filter(i=>has(i)&&S.srs[i]&&!ids.includes(i))),...shuf(unitIds(nu.id))];
  for(const i of add){if(ids.length>=10)break;if(!ids.includes(i))ids.push(i)}startQuiz(shuf(ids),null)}
-function talkO(){M.o=shuf([0,1,2]);M.bad=[];M.ans=null;M.tr=false}
+function talkO(){const c=TK(M.id),x=TL(c,M.i,1),ok=[x.it,...x.alts].map(norm);M.o=shuf([0,1,2].filter(o=>!o||!ok.includes(norm(c.t[M.i][3+o][0]))));M.bad=[];M.ans=null;M.tr=false}
 
 /* ---------- Actions ---------- */
 const ACT={
+ step:b=>{const{k,u}=b.dataset;if(k==="g"){M={type:"gram",u};render();window.scrollTo(0,0)}else if(k==="w")ACT.cards(b);else if(k==="q")ACT.quiz(b);else ACT.talk({dataset:{id:"t"+u.slice(1)}});if(view!==chapOf(u)[0]){view=chapOf(u)[0];history.replaceState(null,"","#"+view)}},
+ gdone:()=>{const u=M.u;seen("g:"+u);const p=curStep(chapOf(u));M=null;if(p&&p.c===chapOf(u))ACT.step({dataset:{k:p.s.k,u:p.s.u}});else{render();window.scrollTo(0,0)}},
  daily:()=>daily(),
  bt:b=>{BT=b.dataset.t;render();window.scrollTo(0,0)},
  acc:b=>{const i=$("#ty");i.setRangeText(b.dataset.c,i.selectionStart,i.selectionEnd,"end");i.focus()},
@@ -861,11 +934,11 @@ const ACT={
  talk:b=>{M={type:"talk",id:b.dataset.id,i:0,score:0,xp:0};talkO();render();window.scrollTo(0,0)},
  ttr:()=>{M.tr=true;render()},
  tpick:b=>{const t=TALK.find(x=>x.id===M.id).t[M.i],o=M.o[+b.dataset.k];if(M.ans||M.bad.includes(o))return;
-  if(o){M.bad.push(o);render();return}if(!M.bad.length){M.score++;M.xp+=10}else M.xp+=5;M.ans=true;say(t[2]);render();const n=$("#tn");if(n){n.scrollIntoView({block:"nearest"});n.focus({preventScroll:true})}},
+  if(o){M.bad.push(o);render();return}if(!M.bad.length){M.score++;M.xp+=10}else M.xp+=5;M.ans=true;sayItem(TL(TK(M.id),M.i,1).id);render();const n=$("#tn");if(n){n.scrollIntoView({block:"nearest"});n.focus({preventScroll:true})}},
  tnext:()=>{const c=TALK.find(x=>x.id===M.id);M.i++;if(M.i>=c.t.length){S.talk[c.id]=Math.max(S.talk[c.id]||0,M.score);addXP(M.xp);M.ans=null}else talkO();render();const l=[...document.querySelectorAll(".bub")].pop();if(l)l.scrollIntoView({block:"center"})},
- cards:b=>{const u=b.dataset.u;M={type:"cards",u,list:unitIds(u).filter(i=>IT[i].k==="w"),i:0,flip:false};HEARD="";render();window.scrollTo(0,0)},
+ cards:b=>{const u=b.dataset.u;M={type:"cards",u,list:unitIds(u).filter(i=>IT[i].k==="w"||IT[i].line==="b"),i:0,flip:false};HEARD="";render();window.scrollTo(0,0)},
  flip:()=>{M.flip=!M.flip;render()},
- next:()=>{const id=M.list[M.i];if(!S.srs[id])S.srs[id]={b:0,due:Date.now()};HEARD="";if(M.i<M.list.length-1){M.i++;M.flip=false;save();render()}else{save();startQuiz(quizFor(M.u),M.u)}},
+ next:()=>{const id=M.list[M.i];if(!S.srs[id])S.srs[id]={b:0,due:Date.now()};HEARD="";if(M.i<M.list.length-1){M.i++;M.flip=false;save();render()}else{seen("w:"+M.u);startQuiz(quizFor(M.u),M.u)}},
  prev:()=>{if(M.i>0){M.i--;M.flip=false;HEARD="";render()}},
  quiz:b=>startQuiz(quizFor(b.dataset.u),b.dataset.u),
  speakall:b=>{const ids=shuf(unitIds(b.dataset.u)).slice(0,10);M={type:"quiz",qs:ids.map(id=>({id,t:"speak"})),i:0,score:0,xp:0,u:null};prepQ();render();window.scrollTo(0,0)},
